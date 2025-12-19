@@ -3,8 +3,8 @@ import Projects from "../components/Projects";
 import Clients from "../components/Clients";
 import WhyChooseUs from "../components/WhyChooseUs";
 import Footer from "../components/Footer";
-import Hero from "../components/hero";
-import About from "../components/about";
+import Hero from "../components/Hero";
+import About from "../components/About";
 
 const LandingPage = () => {
   return (
